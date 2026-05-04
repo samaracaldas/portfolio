@@ -69,7 +69,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="mb-4 h-8 md:h-10"
+          className="mb-4 min-h-8 md:min-h-10"
         >
           <p className="text-xl md:text-2xl text-muted-foreground font-serif italic">
             {displayText}
@@ -105,7 +105,7 @@ export function Hero() {
               ],
             }}
             transition={{ duration: 1.5, delay: 0.8, ease: "easeOut" }}
-            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#0078D4]/40 bg-[#0078D4]/5"
+            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#0078D4]/40 bg-[#0078D4]/5 whitespace-nowrap"
           >
             <Cloud className="w-4 h-4 text-[#0078D4]" strokeWidth={2} />
             <div className="flex items-center gap-2">

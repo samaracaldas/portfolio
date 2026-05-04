@@ -14,9 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Developer Portfolio',
+  title: 'Samara Caldas',
   description: 'Full-stack developer crafting thoughtful digital experiences',
-  generator: 'v0.app',
   icons: {
     icon: [
       {
