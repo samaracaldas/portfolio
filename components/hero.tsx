@@ -105,14 +105,14 @@ export function Hero() {
               ],
             }}
             transition={{ duration: 1.5, delay: 0.8, ease: "easeOut" }}
-            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#0078D4]/40 bg-[#0078D4]/5 whitespace-nowrap"
+            className="flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#0078D4]/40 bg-[#0078D4]/5 w-full sm:w-fit"
           >
-            <Cloud className="w-4 h-4 text-[#0078D4]" strokeWidth={2} />
-            <div className="flex items-center gap-2">
-              <span className="text-sm font-medium text-foreground">
+            <Cloud className="w-4 h-4 shrink-0 text-[#0078D4]" strokeWidth={2} />
+            <div className="flex items-center gap-2 flex-1 sm:flex-none">
+              <span className="text-xs sm:text-sm font-medium text-foreground">
                 Microsoft Certified: Azure Fundamentals
               </span>
-              <span className="text-xs font-mono text-[#0078D4]/70">AZ-900</span>
+              <span className="text-xs font-mono text-[#0078D4]/70 ml-auto sm:ml-0">AZ-900</span>
             </div>
           </motion.div>
         </motion.div>
