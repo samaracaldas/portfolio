@@ -104,7 +104,7 @@ export function Navigation() {
           <a
             href="#hero"
             onClick={(e) => { e.preventDefault(); smoothScrollTo("#hero"); }}
-            className="font-semibold text-lg hover:text-primary transition-colors"
+            className="font-semibold text-lg hover:text-primary transition-colors outline-none"
           >
             SC<span className="text-primary">.</span>
           </a>
